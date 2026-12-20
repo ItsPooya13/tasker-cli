@@ -3,7 +3,7 @@ import argparse
 import json
 from pathlib import Path
 
-APP_VERSION = "1.1.0-alpha"
+APP_VERSION = "1.1.0"
 DATA_FILE = Path.home() / ".tasker_tasks.json"
 
 
